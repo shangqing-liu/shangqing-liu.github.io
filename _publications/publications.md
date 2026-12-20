@@ -7,6 +7,14 @@ author_profile: true
 
 You can also find my articles on my [Google Scholar](https://scholar.google.com/citations?hl=en&user=Rl0-phkAAAAJ&view_op=list_works&sortby=pubdate){:target="_blank"}. Name marked with \# implies that the co-first author, \* implies the corresponding author.
 
+
+### 2027
+  * (ICSE 2027) Suwan Li, Lei Bu\*, **Shangqing Liu\***, Yile Wang, Guangdong Bai, Fuman Xie, Kai Chen, Chang Yue. **A Comprehensive Study of Implementation Bugs in Multi-modal Agents.** In Proceedings of the 49th International Conference on Software Engineering.
+
+
+
+
+
 ### 2026
   * (GLOBECOM 2026) Xiaojie Li, Yu Han, Han Fang, **Shangqing Liu**, Shi Jin, Chao-Kai Wen. **Rethinking Radiomap Blind Prediction with Limited Environment and Configuration Representations.** In Proceedings of the 2026 IEEE Global Communications Conference.
   * (ASE 2026) Ruirui He, Hanqing Lu, Lezhi Ma, Kai Ye, Qiong Wu, **Shangqing Liu\***, Lei Bu\*, Xuandong Li. **From Vibe to Spec: An Empirical Study to Demystify Specifications in Code Generation.** In Proceedings of the 41th IEEE/ACM International Conference on Automated Software Engineering.
