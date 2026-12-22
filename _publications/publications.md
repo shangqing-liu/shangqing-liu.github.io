@@ -9,8 +9,8 @@ You can also find my articles on my [Google Scholar](https://scholar.google.com/
 
 
 ### 2027
+  * (TOSEM) Wei Ma, Zhi Chen, Jingxu Gu, Tianlin Li, **Shangqing Liu**, Lingxiao Jiang. **Same Signal, Different Associations: A Cross-Framework Behavioral Analysis of Software Engineering Agents.** In ACM Transactions on Software Engineering and Methodology.
   * (ICSE 2027) Suwan Li, Lei Bu\*, **Shangqing Liu\***, Yile Wang, Guangdong Bai, Fuman Xie, Kai Chen, Chang Yue. **A Comprehensive Study of Implementation Bugs in Multi-modal Agents.** In Proceedings of the 49th International Conference on Software Engineering.
-
 
 
 
